@@ -15,7 +15,7 @@ function eZSiteCommonINISettings( $parameters )
 {
     return array(
         array( 'name' => 'site.ini',
-               'settings' => array( 'ExtensionSettings' => array( 'ActiveExtensions' => array( 'sevenx_smarty' ) ) ) )
+               'settings' => array( 'ExtensionSettings' => array( 'ActiveExtensions' => array( 'sevenx_smarty', 'exp_proxy_purge' ) ) ) )
     );
 }
 
