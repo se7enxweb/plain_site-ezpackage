@@ -12,7 +12,7 @@ package format 3.8.0, version 1.1-2) and is kept here with its original files, h
 
 | Package | Type | What it brings |
 |---|---|---|
-| `plain_site` | site | A stripped installation with no special toolbar or menu choices: the user and admin siteaccess settings (`settings/ini-site.php`, `settings/ini-admin.php`), the roles (`settings/roles.php`) and the preferences (`settings/preferences.php`). `settings/ini-common.php` activates `sevenx_smarty`, the Smarty extension the kernel requires; the setup wizard adds its own default extensions around it |
+| `plain_site` | site | A stripped installation with no special toolbar or menu choices: the user and admin siteaccess settings (`settings/ini-site.php`, `settings/ini-admin.php`), the roles (`settings/roles.php`) and the preferences (`settings/preferences.php`). `settings/ini-common.php` activates `exp_proxy_purge`; the setup wizard adds its own default extensions around it. Smarty templates need no extension (the kernel's `lib/smarty`) |
 
 The folder has a `package.xml` (name, version, dependencies, install items) and the files the package installs. It
 needs no other package and no content classes beyond those of a new installation.
