@@ -7,15 +7,14 @@
  */
 
 /**
- * site.ini [ExtensionSettings] ActiveExtensions[]: sevenx_smarty, the Smarty extension (the kernel's composer.json
- * requires it). On Exponential 6.0.15 the engine is the kernel's (lib/smarty) and the extension adds no classes. The
- * setup wizard puts its own default extensions around this list.
+ * site.ini [ExtensionSettings] ActiveExtensions[]: exp_proxy_purge. Smarty templates need no extension (the kernel's
+ * lib/smarty). The setup wizard puts its own default extensions around this list.
  */
 function eZSiteCommonINISettings( $parameters )
 {
     return array(
         array( 'name' => 'site.ini',
-               'settings' => array( 'ExtensionSettings' => array( 'ActiveExtensions' => array( 'sevenx_smarty', 'exp_proxy_purge' ) ) ) )
+               'settings' => array( 'ExtensionSettings' => array( 'ActiveExtensions' => array( 'exp_proxy_purge' ) ) ) )
     );
 }
 
